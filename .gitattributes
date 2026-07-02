@@ -1,0 +1,15 @@
+# Normalize text files across platforms.
+* text=auto eol=lf
+
+# Keep source and docs on LF.
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# Treat model and dataset artifacts as binary.
+*.pt -text
+*.ckpt -text
+*.bin -text
+*.gz -text
